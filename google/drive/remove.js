@@ -1,9 +1,11 @@
 {
     const selectors = [
-        `.a-w-x .h-Yo:has(+ .h-v .Nsw7Y)`,
-        `.a-w-x .h-v:has(.Nsw7Y)`,
-        `.a-s-tb-sc-Ja-Q.a-s-tb-sc-Ja-Q-Nm.a-s-tb-Kg-Q:has(.h-sb-Ic.h-R-d.a-c-d.a-r-d.iQnZTe.SMHH7)`,
-        `.gb_ze.gb_ye[id="WWNEkf"]`
+        `.z39Ete`,
+        `li[role="menuitem"][data-key="10"]`,
+        `li[role="menuitem"][data-key="13"]`,
+        `li[role="menuitem"][data-key="14"]`,
+        `span:has(li[role="menuitem"][data-key="13"]) + li[role="separator"]`,
+        `.gb_Pe.gb_Oe[id="WWNEkf"]`
     ]
 
     purgeLLMElements()
