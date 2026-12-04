@@ -4,7 +4,6 @@
         `li[role="menuitem"][data-key="10"]`,
         `li[role="menuitem"][data-key="13"]`,
         `li[role="menuitem"][data-key="14"]`,
-        `span:has(li[role="menuitem"][data-key="13"]) + li[role="separator"]`,
         `.gb_Pe.gb_Oe[id="WWNEkf"]`
     ]
 
